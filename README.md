@@ -14,7 +14,7 @@ Outside of work, I enjoy building things that combine software, AI, and practica
 
 ## 🚀 Things I've built
 
-### [VisionBuddy](https://github.com/RainyAlgorithms/visionbuddy) — AI-powered navigation assistant
+### [VisionBuddy](https://github.com/RainyAlgorithms/visionbuddy) - AI-powered navigation assistant
 
 An accessibility-focused assistant that combines real-time camera analysis and voice interaction to help visually impaired users understand and navigate their surroundings.
 
@@ -26,7 +26,7 @@ Also implemented a Snowflake-backed registry of verified paths and hazards, with
 
 ---
 
-### [Foosgoos](https://github.com/Csermakd/foosgoos) — Computer vision foosball tracker
+### [Foosgoos](https://github.com/Csermakd/foosgoos) - Computer vision foosball tracker
 
 A full-stack foosball tracking system that uses an overhead camera and computer vision to detect goals, maintain scores, and provide a reviewable history of gameplay.
 
@@ -38,7 +38,7 @@ Designed a durable event log with timestamped goals, score corrections, and huma
 
 ---
 
-### [Esha's Adventure](https://github.com/RainyAlgorithms/esha-portfolio) — Interactive developer portfolio
+### [Esha's Adventure](https://github.com/RainyAlgorithms/esha-portfolio) - Interactive developer portfolio
 
 My personal portfolio, built as a playable game inspired by Fireboy and Watergirl.
 
@@ -52,7 +52,7 @@ The portfolio content is served from Supabase through a FastAPI backend, while t
 
 ---
 
-### Turtle — AI chess engine
+### Turtle - AI chess engine
 
 A custom chess engine developed for ChessHacks, combining traditional search algorithms with neural-network evaluation. It achieved a **Top 15 finish out of 70 participants**.
 
@@ -64,7 +64,7 @@ Experimented with Monte Carlo Tree Search as an alternative strategy.
 
 ---
 
-### [Unix Shell](https://github.com/RainyAlgorithms/Unix-Shell) — Systems programming
+### [Unix Shell](https://github.com/RainyAlgorithms/Unix-Shell) - Systems programming
 
 A custom Unix shell written in C, implementing process creation, background execution, pipes, and signal handling.
 
