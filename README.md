@@ -2,7 +2,9 @@
 
 I'm a fourth-year **Computer Science Specialist at the University of Toronto**, with a minor in Mathematics, graduating in Spring 2027.
 
-I've spent my co-op terms gaining experience across **full-stack software engineering, machine learning, and biomedical research**. Most recently, I was a Full Stack Developer Intern at **Airbus**, where I worked on frontend and backend development using React, JavaScript, TypeScript, Python, FastAPI, and C#/.NET, building and improving enterprise software applications. I also worked as a Machine Learning Developer Intern at **Airbus**, gaining hands-on experience with AI/ML development, model training, data processing, and cloud-based ML pipelines using Python, PyTorch, and AWS SageMaker. I also developed full-stack biomedical research software at the **Lunenfeld-Tanenbaum Research Institute and Ontario Institute for Cancer Research**, working with React, Flask, Python, and computer vision technologies.
+I've spent my co-op terms gaining experience across **full-stack software engineering, machine learning, and biomedical research**.
+
+Most recently, I was a Full Stack Developer Intern at **Airbus**, where I worked on frontend and backend development using React, JavaScript, TypeScript, Python, FastAPI, and C#/.NET, building and improving enterprise software applications. I also worked as a Machine Learning Developer Intern at **Airbus**, gaining hands-on experience with AI/ML development, model training, data processing, and cloud-based ML pipelines using Python, PyTorch, and AWS SageMaker. I also developed full-stack biomedical research software at the **Lunenfeld-Tanenbaum Research Institute and Ontario Institute for Cancer Research**, working with React, Flask, Python, and computer vision technologies.
 
 Outside of work, I enjoy building things that combine software, AI, and practical problems - from computer vision applications to chess engines and interactive games.
 
